@@ -24,6 +24,7 @@ A lo largo de nuestra trayectoria, hemos desarrollado e implementado soluciones 
   Aplicación de delivery de alimentos que conecta usuarios con productos a precio de costo. Integra geolocalización en tiempo real para la asignación eficiente de pedidos, seguimiento de repartidores y optimización de tiempos de entrega, todo bajo un enfoque sostenible y comprometido con el medio ambiente.
 <img width="429" height="936" alt="image" src="https://github.com/user-attachments/assets/5a7cb35b-4264-4d5e-9a89-717760f11efa" />
 
+
 [Ver video](https://www.facebook.com/reel/1019929263537743)
 
 ### Enfoque Tecnológico
