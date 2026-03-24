@@ -8,6 +8,9 @@ A lo largo de nuestra trayectoria, hemos desarrollado e implementado soluciones 
 
 - **ROR**  
   Aplicación de operador logístico actualmente en funcionamiento en España. Ofrece soluciones de transporte integrales, respaldadas por un equipo de profesionales, permitiendo conectar negocios con el mundo mediante una gestión eficiente, seguimiento en tiempo real y alta confiabilidad en cada entrega.
+<img width="1917" height="1079" alt="image" src="https://github.com/user-attachments/assets/a9e3083d-206a-4b9d-a208-9650f8bebf35" />
+<img width="1918" height="1079" alt="image" src="https://github.com/user-attachments/assets/850e428f-3751-4e53-bccc-2fa6c3bbff2b" />
+
 
 - **DHM Distribuidora**  
   Plataforma enfocada en la gestión y optimización de procesos de distribución. Cuenta con cobertura del 100% en mercados tradicionales y más de 9.000 puntos de distribución, incorporando herramientas de geolocalización para el control de rutas, monitoreo de personal en campo y mejora continua en la logística de entrega.
