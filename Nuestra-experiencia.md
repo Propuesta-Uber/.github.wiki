@@ -15,6 +15,9 @@ A lo largo de nuestra trayectoria, hemos desarrollado e implementado soluciones 
 - **DHM Distribuidora**  
   Plataforma enfocada en la gestión y optimización de procesos de distribución. Cuenta con cobertura del 100% en mercados tradicionales y más de 9.000 puntos de distribución, incorporando herramientas de geolocalización para el control de rutas, monitoreo de personal en campo y mejora continua en la logística de entrega.
 <img width="389" height="843" alt="image" src="https://github.com/user-attachments/assets/6a60d212-1f2e-42ec-9171-5065e1848d54" />
+<img width="390" height="845" alt="image" src="https://github.com/user-attachments/assets/41c83516-ea29-4dcd-b2d4-b4d90544dc5e" />
+<img width="392" height="852" alt="image" src="https://github.com/user-attachments/assets/e7b9bb33-d94a-442e-b8e2-5d2c866973d0" />
+
 
 
 - **TAPEKE**  
