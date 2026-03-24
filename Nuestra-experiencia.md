@@ -14,6 +14,8 @@ A lo largo de nuestra trayectoria, hemos desarrollado e implementado soluciones 
 
 - **DHM Distribuidora**  
   Plataforma enfocada en la gestión y optimización de procesos de distribución. Cuenta con cobertura del 100% en mercados tradicionales y más de 9.000 puntos de distribución, incorporando herramientas de geolocalización para el control de rutas, monitoreo de personal en campo y mejora continua en la logística de entrega.
+<img width="389" height="843" alt="image" src="https://github.com/user-attachments/assets/6a60d212-1f2e-42ec-9171-5065e1848d54" />
+
 
 - **TAPEKE**  
   Aplicación de delivery de alimentos que conecta usuarios con productos a precio de costo. Integra geolocalización en tiempo real para la asignación eficiente de pedidos, seguimiento de repartidores y optimización de tiempos de entrega, todo bajo un enfoque sostenible y comprometido con el medio ambiente.
