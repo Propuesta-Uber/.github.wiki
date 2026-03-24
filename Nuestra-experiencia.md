@@ -23,6 +23,9 @@ A lo largo de nuestra trayectoria, hemos desarrollado e implementado soluciones 
 - **TAPEKE**  
   Aplicación de delivery de alimentos que conecta usuarios con productos a precio de costo. Integra geolocalización en tiempo real para la asignación eficiente de pedidos, seguimiento de repartidores y optimización de tiempos de entrega, todo bajo un enfoque sostenible y comprometido con el medio ambiente.
 <img width="429" height="936" alt="image" src="https://github.com/user-attachments/assets/5a7cb35b-4264-4d5e-9a89-717760f11efa" />
+<img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/b8ab97ae-48d6-4b28-ab7a-572ed82ceb40" />
+<img width="321" height="693" alt="image" src="https://github.com/user-attachments/assets/a8f1546c-f3f8-478a-aea6-a65333b7c366" />
+<img width="320" height="692" alt="image" src="https://github.com/user-attachments/assets/9f444d85-88cc-4ce8-9e8d-d7ac83d6e213" />
 
 
 [Ver video](https://www.facebook.com/reel/1019929263537743)
